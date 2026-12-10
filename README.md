@@ -2,6 +2,8 @@
 
 Recipely is a role-based recipe-sharing web application built for a Java Web project. It demonstrates Servlets, JDBC, OOP, collections and generics, exception handling, and synchronized background processing.
 
+Review 2 planning and design evidence is available in [docs/review-2.md](docs/review-2.md). The public build status is available on the [GitHub Actions page](https://github.com/HarshIsWorthIt/Online-Recipe-Complete/actions).
+
 ## Requirements covered
 
 | Rubric area | Implementation |
@@ -12,6 +14,7 @@ Recipely is a role-based recipe-sharing web application built for a Java Web pro
 | Database operation classes | `DatabaseManager`, `DatabaseInitializer`, `UserRepository`, and `RecipeRepository` |
 | JDBC | SQLite JDBC driver, prepared statements, schema initialization, and transactions |
 | Servlets and web integration | MVC-style Servlet controllers, JSP views, session authentication, and an authorization filter |
+| Code quality and testing | JUnit 5 tests cover role creation, moderation state, recipe timing, and immutable metrics snapshots; GitHub Actions runs `mvn clean verify` on every push |
 
 ## Technology
 
@@ -26,7 +29,7 @@ Recipely is a role-based recipe-sharing web application built for a Java Web pro
 
 1. Install Java 21 and Maven 3.9 or newer.
 2. Open a terminal in this folder.
-3. Run `mvn clean package` to create `target/recipely.war`.
+3. Run `mvn clean verify` to execute the tests and create `target/recipely.war`.
 4. Run `mvn jetty:run` to start the local server.
 5. Open `http://localhost:8080`.
 
@@ -53,6 +56,8 @@ src/main/java/com/recipely/
 src/main/webapp/
   WEB-INF/views/ JSP views
   assets/        CSS
+src/test/java/   JUnit tests for the domain and cache classes
+docs/            Review 2 database, UI, quality and collaboration evidence
 ```
 
 ## Notes

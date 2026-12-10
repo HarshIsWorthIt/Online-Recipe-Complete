@@ -16,5 +16,5 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      - name: Build the WAR
+      - name: Run tests and build the WAR
         run: mvn --batch-mode clean verify
