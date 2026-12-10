@@ -2,7 +2,7 @@
 
 Recipely is a role-based recipe-sharing web application built for a Java Web project. It demonstrates Servlets, JDBC, OOP, collections and generics, exception handling, and synchronized background processing.
 
-Review 2 planning and design evidence is available in [docs/review-2.md](docs/review-2.md). The public build status is available on the [GitHub Actions page](https://github.com/HarshIsWorthIt/Online-Recipe-Complete/actions).
+Review 2 planning and design evidence is available in [docs/review-2.md](docs/review-2.md), with a submission-ready [Review 2 presentation PDF](docs/recipely-review-2-presentation.pdf). The public build status is available on the [GitHub Actions page](https://github.com/HarshIsWorthIt/Online-Recipe-Complete/actions).
 
 ## Requirements covered
 
